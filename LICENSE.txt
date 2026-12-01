@@ -1,0 +1,5 @@
+MEDIA MANAGER
+Copyright (C) 2026 Made by Aadhinath.
+All rights reserved.
+
+Third-party components retain their respective licenses.
